@@ -37,7 +37,7 @@ document.getElementById('bprofile').addEventListener("click", function() {
 
 document.querySelectorAll('section').forEach(element => {
     if(element.id == default_section){
-        element.style.display = 'block';
+        element.style.display = 'flex';
     }else{
         element.style.display = 'none';
     }
@@ -45,6 +45,6 @@ document.querySelectorAll('section').forEach(element => {
 
 function loadSection(section){
     document.getElementById(temp_section).style.display = 'none';
-    document.getElementById(section).style.display = 'block';
+    document.getElementById(section).style.display = 'flex';
     temp_section = section;
 }
